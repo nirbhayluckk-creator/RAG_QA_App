@@ -1,0 +1,10 @@
+langchain
+langchain-community
+langchain-openai
+faiss-cpu
+openai
+streamlit
+pymupdf          # for PDFs
+python-docx      # for Word docs
+tiktoken
+python-dotenv
